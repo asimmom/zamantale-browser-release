@@ -1,0 +1,1 @@
+# zamantale-browser-release
